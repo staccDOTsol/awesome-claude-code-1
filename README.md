@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 我来帮你将文件2中的新项目补充到文件1中，保持原有格式：
 
 # Awesome Claude Code [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
